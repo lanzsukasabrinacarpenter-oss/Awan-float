@@ -1,4 +1,4 @@
-name: build apk
+name: awan float 
 on: { push: { branches: [main] }, workflow_dispatch: {} }
 jobs:
   build:
